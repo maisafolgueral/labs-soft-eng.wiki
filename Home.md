@@ -11,5 +11,5 @@
 [**Definição dos Requisitos Funcionais e Não Funcionais**](https://github.com/maisafolgueral/labs-soft-eng/wiki/Lista-de-Requisitos)
 
 ## Modelagem
-[**Criação dos Diagramas**](https://github.com/maisafolgueral/labs-soft-eng/wiki/Lista-de-Requisitos)
+[**Criação dos Diagramas**](https://github.com/maisafolgueral/labs-soft-eng/wiki/Modelagem)
 
