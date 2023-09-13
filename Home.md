@@ -16,5 +16,5 @@ Quadro Kanban: https://github.com/users/maisafolgueral/projects/2
 
 ### [**3. Modelagem**](https://github.com/maisafolgueral/labs-soft-eng/wiki/3.-Modelagem)	
 
-## [**4. Arquitetura de software**](https://github.com/maisafolgueral/labs-soft-eng/wiki/4.-Arquitetura-de-Software)
+### [**4. Arquitetura de software**](https://github.com/maisafolgueral/labs-soft-eng/wiki/4.-Arquitetura-de-Software)
 
