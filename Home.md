@@ -1,4 +1,7 @@
-# Laboratório de Engenharia de Software 
+# Universidade Presbiteriana Mackenzie - Lab de Engenharia de Software - 2023
+
+Repositório Github: https://github.com/maisafolgueral/labs-soft-eng <br/>
+Quadro Kanban: https://github.com/users/maisafolgueral/projects/2
 
 |NOME                           |TIA                 |
 |-------------------------------|--------------------|
@@ -7,9 +10,11 @@
 |Maisa Folgueral                |32121385            |
 |Matheus Farias                 |32138271            |
 
-## Levantamento de Requisitos
-[**Definição dos Requisitos Funcionais e Não Funcionais**](https://github.com/maisafolgueral/labs-soft-eng/wiki/Lista-de-Requisitos)
+## [**1. Definição do produto**](https://github.com/maisafolgueral/labs-soft-eng/wiki/1.-Defini%C3%A7%C3%A3o-do-produto)
 
-## Modelagem
-[**Criação dos Diagramas**](https://github.com/maisafolgueral/labs-soft-eng/wiki/Modelagem)
+## [**2. Requisitos**](https://github.com/maisafolgueral/labs-soft-eng/wiki/2.-Requisitos)
+
+## [**3. Modelagem**](https://github.com/maisafolgueral/labs-soft-eng/wiki/3.-Modelagem)	
+
+## [**4. Arquitetura de software**](https://github.com/maisafolgueral/labs-soft-eng/wiki/4.-Arquitetura-de-Software)
 
